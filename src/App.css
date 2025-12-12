@@ -1,0 +1,192 @@
+/* ===========================================
+   GENERAL CONTAINER
+=========================================== */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* ===========================================
+   SERVICES GRID
+=========================================== */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  justify-content: center;
+  align-items: stretch; /* all cards same height */
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  border-radius: 16px;
+  background-color: #1a1e2b;
+  color: #dde6f2;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 207, 255, 0.3);
+}
+
+/* ===========================================
+   PROJECTS GRID
+=========================================== */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  justify-content: center;
+  align-items: stretch;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  padding: 20px;
+  border-radius: 16px;
+  background-color: #1a1e2b;
+  color: #dde6f2;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 207, 255, 0.25);
+}
+
+.project-card h4 {
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+/* ===========================================
+   CONTACT SECTION
+=========================================== */
+.contact-section {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  flex-wrap: wrap; /* for mobile responsiveness */
+}
+
+.contact-form,
+.contact-info {
+  flex: 1 1 300px; /* responsive width */
+  max-width: 500px;
+}
+
+/* Form fields */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #4b5563;
+  background-color: #0a0f1c;
+  color: #dde6f2;
+  font-size: 1rem;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #00cfff;
+  box-shadow: 0 0 8px rgba(0, 207, 255, 0.5);
+}
+
+/* Contact button */
+.contact-form button,
+a.contact-btn {
+  width: 100%;
+  padding: 14px 25px;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #00cfff, #00f6ff);
+  border: none;
+  font-weight: 600;
+  color: #fff;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.contact-form button:hover,
+a.contact-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 207, 255, 0.5);
+  background: linear-gradient(90deg, #00f6ff, #00cfff); /* hover gradient */
+}
+
+/* ===========================================
+   RESPONSIVE FIXES
+=========================================== */
+
+/* Tablets */
+@media (max-width: 900px) {
+  .services-grid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+  }
+
+  .projects-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  }
+
+  .contact-section {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .service-card,
+  .project-card {
+    padding: 18px;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    padding: 12px;
+    font-size: 0.95rem;
+  }
+
+  .contact-form button {
+    padding: 12px 20px;
+    font-size: 0.95rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .services-grid,
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .service-card,
+  .project-card {
+    padding: 16px;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    padding: 10px;
+    font-size: 0.9rem;
+  }
+
+  .contact-form button {
+    padding: 12px 16px;
+    font-size: 0.9rem;
+  }
+}

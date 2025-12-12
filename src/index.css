@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* custom utilities */
+:root {
+  --accent-from: #5b21b6; /* indigo */
+  --accent-to: #7c3aed;   /* purple */
+}
+
+/* ensure body background transitions nicely */
+body {
+  transition: background-color 300ms ease, color 300ms ease;
+}
