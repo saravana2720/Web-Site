@@ -22,8 +22,8 @@ const services = [
       "Automating workflows using Python, LangChain, OpenAI API, reducing manual effort and increasing efficiency.",
   },
   {
-    title: "Predictive Intelligent ",
-    animation: "/assets/animations/Ai.json",
+    title: "Predictive Intelligent",
+    animation: "/assets/animations/ai.json",
     description:
       " Leveraging advanced analytics to build smart systems that anticipate trends and enhance decision-making.",
   },
