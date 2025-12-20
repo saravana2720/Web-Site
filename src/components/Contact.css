@@ -226,14 +226,14 @@ html {
 }
 
 .footer-logo {
-  width: 140px;
+  width: 130px;
 }
 
 .footer-tagline {
   font-size: 13px;
   color: #9aa7ff;
   max-width: 300px;
-  line-height: 1.6;
+  line-height: 2.3;
 }
 
 .footer-col {
