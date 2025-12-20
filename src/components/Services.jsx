@@ -23,7 +23,7 @@ const services = [
   },
   {
     title: "Predictive Intelligent",
-    animation: "/assets/animations/AI.json",
+    animation: "/assets/animations/Ml.json",
     description:
       " Leveraging advanced analytics to build smart systems that anticipate trends and enhance decision-making.",
   },
