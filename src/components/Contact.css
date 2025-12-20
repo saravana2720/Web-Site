@@ -20,7 +20,7 @@ html {
 /* ================= CONTACT SECTION ================= */
 .contact-section {
   width: 100%;
-  background: linear-gradient(135deg, #0a001a, #140033);
+  background: linear-gradient(135deg, #0a001a, #05000c);
   padding: 80px 20px;
 }
 
@@ -206,7 +206,7 @@ html {
 
 /* ================= FOOTER ================= */
 .footer {
-  background: #0a001a;
+  background: #00020a;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
