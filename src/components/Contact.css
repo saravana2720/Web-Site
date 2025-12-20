@@ -226,17 +226,22 @@ html {
 
 .footer-logo {
   width: 110px;
-  margin-left: 8px;
+  margin: 0 auto;       /* center logo */
+  display: block;
 }
 
+
 .footer-tagline {
-  font-size: 0.95rem;
+  font-size: 0.75rem;
   color: #9aa7ff;
   line-height: 1.4;
   letter-spacing: 0.5px;
-  text-align: left;
+
+  text-align: center;   /* center text */
   max-width: 260px;
+  margin: 6px auto 0;   /* center block under logo */
 }
+
 
 .footer-col {
   display: flex;
@@ -288,10 +293,13 @@ html {
     text-align: center;
   }
 
-  .footer-brand,
-  .footer-col {
-    align-items: center;
-  }
+  .footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* centers children */
+  text-align: center;
+}
+
 
   .footer-logo {
     margin-left: 0;
