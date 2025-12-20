@@ -5,7 +5,7 @@ import "./Services.css";
 const services = [
   {
     title: "Web Development",
-    animation: "/assets/animations/frontend.json",
+    animation: "/assets/animations/Frontend.json",
     description:
       "Designing responsive, visually refined, and high-performance user interfaces that ensure seamless user experiences across all devices.",
   },
@@ -16,7 +16,7 @@ const services = [
       "Designing secure, scalable, and high-performance backend architectures for reliable, efficient, and long-term application stability.",
   },
   {
-    title: "AI-Automation",
+    title: "Ai-Automation",
     animation: "/assets/animations/automation.json",
     description:
       "Automating workflows using Python, LangChain, OpenAI API, reducing manual effort and increasing efficiency.",
