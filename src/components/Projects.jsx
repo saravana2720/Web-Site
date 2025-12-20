@@ -2,12 +2,12 @@ import React, { useEffect, useState } from "react";
 import "./Projects.css";
 
 const projectsData = [
-  { title: "Banana Trading App", short: "Web Application", description: "A clean and responsive trading interface built using HTML and CSS, integrated with Gradio, and deployed on Netlify." },
+  { title: "Banana Trading App", short: "Web Application", description: "Banana trading app for Sri Maha Lakshmi Traders, providing streamlined operations with a clean UI, interactive features, and fast deployment.and deployed on Netlify." },
   { title: "Real-Time Object Detection", short: "Computer Vision", description: "AI-powered real-time object detection from live video streams using deep learning techniques." },
-  { title: "Sign Language Classifier", short: "Deep Learning", description: "A CNN-based system that recognizes hand gestures and converts them into sign language." },
+  { title: "Sign Language Classifier", short: "Deep Learning", description: "An AI-powered system designed to identify hand gestures and translate them into corresponding sign language representations." },
   { title: "Chat Bot", short: "Generative AI", description: "An intelligent knowledge chatbot leveraging Retrieval-Augmented Generation to provide accurate responses grounded in relevant documents." },
   { title: "MLOps Pipeline", short: "MLOps", description: "An MLOps workflow that ensures reliable model deployment, continuous monitoring, and scalable machine learning solutions." },
-  { title: "SkillMorph Solutions Web App", short: "Business Website", description: "Modern business web application with high performance and clean UI." }
+  { title: "SkillMorph Solutions Web App", short: "Business Website", description: "SkillMorph Solutions Web App – a modern, intuitive business application designed for performance and usability." }
 ];
 
 const Projects = () => {
