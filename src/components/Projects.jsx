@@ -30,7 +30,7 @@ const Projects = () => {
       </h2>
 
       <p className="projects-subtitle">
-        At <span>TriMinds Tech</span>, Each project reflects our passion for intelligent design, creativity, and real-world impact.
+        At <span>TriMinds Tech</span>, Each project reflects our passion for intelligent design, creativity, and real-world impact. Whether enhancing digital experiences or automating workflows, we craft smart, efficient solutions that drive meaningful results..
       </p>
 
       {/* DESKTOP MARQUEE */}
